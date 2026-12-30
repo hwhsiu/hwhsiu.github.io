@@ -20,7 +20,7 @@ Wei-Hsiu Hu (胡瑋秀), Ph.D.
 | Tseng, Yu-Huan (曾禹桓) | M.S. Student | 2026- |
 | Yeh, Yi-Ting (葉怡葶) | M.S. Student | 2026- |
 | Chang, Chieh-Ning (張倢寧) | M.S. Student | 2027- |
-| Chen, Shih-Ying (陳詩穎) | M.S. Student | 2025- |
+| Chen, Shih-Ying (陳詩穎) | M.S. Student | 2027- |
 | Wai, Ee-Wen (韋彧雯) | M.S. Student | 2027- |
 | TBD (TBD) | M.S. Student | 2027- |
 | Huwae, Nathaniel Brian Myer (黃舒洋) | M.S. Intl. Student | 2027- |
